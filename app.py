@@ -17,7 +17,7 @@ def get_client() -> genai.Client:
 def get_chat_session(client: genai.Client):
     if "chat" not in st.session_state:
         st.session_state.chat = client.chats.create(
-            model="gemini-3.5-flash",
+            model="gemini-3.5-flash-lite",
             config=types.GenerateContentConfig(
                 system_instruction=(
                     "You are a helpful, concise, and friendly AI assistant. "
